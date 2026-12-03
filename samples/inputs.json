@@ -1,0 +1,17 @@
+[
+  {
+    "task": "Explain why a metal spoon feels colder than a wooden spoon in the same room. Use at most two sentences.",
+    "prompt_a": "Explain the cause to a curious ten-year-old using everyday words.",
+    "prompt_b": "Answer like a physics textbook. Use precise scientific terms."
+  },
+  {
+    "task": "A train leaves at 09:45 and arrives at 11:12. Give the journey time in minutes.",
+    "prompt_a": "Return only the number and its unit.",
+    "prompt_b": "Show the calculation so a reader can check your answer."
+  },
+  {
+    "task": "Translate “The library opens at eight” into French.",
+    "prompt_a": "Return a natural translation with no extra text.",
+    "prompt_b": "Write one idiomatic French sentence and preserve the original meaning."
+  }
+]
